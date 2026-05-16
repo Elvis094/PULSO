@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splash_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Título principal -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="80dp"
+        android:alpha="0"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.6"
+        android:text="@string/title_pulso"
+        android:textColor="#FFFFFF"
+        android:textSize="52sp"
+        android:textStyle="bold" />
+
+    <!-- Subtítulo -->
+    <TextView
+        android:id="@+id/tv_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:alpha="0"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.3"
+        android:text="@string/subtitle_eco"
+        android:textColor="#AAAAAA"
+        android:textSize="16sp" />
+
+    <!-- Tap to start -->
+    <TextView
+        android:id="@+id/tv_tap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="80dp"
+        android:alpha="0"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.4"
+        android:text="@string/tap_to_start"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+</FrameLayout>

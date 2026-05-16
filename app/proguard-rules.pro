@@ -1,0 +1,2 @@
+-keep class com.pulso.game.database.** { *; }
+-keep class androidx.room.** { *; }

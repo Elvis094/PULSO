@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PULSO</string>
+    <string name="title_pulso">P U L S O</string>
+    <string name="subtitle_eco">ecolocalización</string>
+    <string name="tap_to_start">TOCA PARA COMENZAR</string>
+    <string name="high_score_format">HIGH SCORE  %s</string>
+    <string name="level_1">01  /  EL VACÍO</string>
+    <string name="level_2">02  /  ESPEJOS ROTOS</string>
+    <string name="level_3">03  /  EL PÉNDULO</string>
+    <string name="level_4">04  /  MATERIA OSCURA</string>
+    <string name="btn_scores">◈  TABLA DE SCORES</string>
+    <string name="title_scores">SCORES</string>
+    <string name="score_header">#    NV   SCORE    P    R    FECHA</string>
+    <string name="empty_scores">aún no hay scores guardados\njuega tu primer nivel</string>
+    <string name="btn_menu">← MENÚ</string>
+    <string name="level_completed_format">NIVEL %1$d  COMPLETADO\nSCORE: %2$d\nPULSOS USADOS: %3$d   |   REBOTES: %4$d</string>
+</resources>
