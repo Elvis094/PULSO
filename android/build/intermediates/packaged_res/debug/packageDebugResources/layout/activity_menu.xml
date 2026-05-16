@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="40dp"
+        android:paddingTop="60dp"
+        android:paddingBottom="40dp">
+
+        <!-- Logo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.6"
+            android:text="@string/title_pulso"
+            android:textColor="#FFFFFF"
+            android:textSize="42sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="1dp"
+            android:layout_marginVertical="16dp"
+            android:background="#44FFFFFF" />
+
+        <!-- High score -->
+        <TextView
+            android:id="@+id/tv_high_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="48dp"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.2"
+            android:text="@string/high_score_format"
+            android:textColor="#88FFFFFF"
+            android:textSize="14sp" />
+
+        <!-- Nivel 1 -->
+        <Button
+            android:id="@+id/btn_level1"
+            style="@style/Widget.Pulso.LevelButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="@string/level_1" />
+
+        <!-- Nivel 2 -->
+        <Button
+            android:id="@+id/btn_level2"
+            style="@style/Widget.Pulso.LevelButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/level_2" />
+
+        <!-- Nivel 3 -->
+        <Button
+            android:id="@+id/btn_level3"
+            style="@style/Widget.Pulso.LevelButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/level_3" />
+
+        <!-- Nivel 4 -->
+        <Button
+            android:id="@+id/btn_level4"
+            style="@style/Widget.Pulso.LevelButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/level_4" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="24dp"
+            android:background="#22FFFFFF" />
+
+        <!-- Scores -->
+        <Button
+            android:id="@+id/btn_scores"
+            style="@style/Widget.Pulso.LevelButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/btn_scores"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+</ScrollView>

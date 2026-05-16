@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:paddingHorizontal="32dp"
+    android:paddingTop="48dp"
+    android:paddingBottom="24dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.5"
+        android:text="@string/title_scores"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="1dp"
+        android:layout_marginVertical="12dp"
+        android:background="#44FFFFFF" />
+
+    <!-- Resultado del nivel recién completado -->
+    <TextView
+        android:id="@+id/tv_just_completed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="#11FFFFFF"
+        android:fontFamily="monospace"
+        android:padding="16dp"
+        android:textColor="#FFFFCC88"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <!-- Cabecera tabla -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:text="@string/score_header"
+        android:textColor="#55FFFFFF"
+        android:textSize="11sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="8dp"
+        android:background="#22FFFFFF" />
+
+    <!-- Lista de scores (scroll) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/score_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </ScrollView>
+
+    <!-- Sin scores -->
+    <TextView
+        android:id="@+id/tv_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:text="@string/empty_scores"
+        android:textColor="#44FFFFFF"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <!-- Botón menú -->
+    <Button
+        android:id="@+id/btn_menu"
+        style="@style/Widget.Pulso.LevelButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_menu" />
+
+</LinearLayout>

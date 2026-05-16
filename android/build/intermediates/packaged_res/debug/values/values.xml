@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PULSO</string>
+    <string name="btn_menu">← MENÚ</string>
+    <string name="btn_scores">◈  TABLA DE SCORES</string>
+    <string name="empty_scores">aún no hay scores guardados\njuega tu primer nivel</string>
+    <string name="high_score_format">HIGH SCORE  %s</string>
+    <string name="level_1">01  /  EL VACÍO</string>
+    <string name="level_2">02  /  ESPEJOS ROTOS</string>
+    <string name="level_3">03  /  EL PÉNDULO</string>
+    <string name="level_4">04  /  MATERIA OSCURA</string>
+    <string name="score_header">#    NV   SCORE    P    R    FECHA</string>
+    <string name="subtitle_eco">ecolocalización</string>
+    <string name="tap_to_start">TOCA PARA COMENZAR</string>
+    <string name="title_pulso">P U L S O</string>
+    <string name="title_scores">SCORES</string>
+    <style name="Theme.Pulso" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="colorPrimary">@android:color/white</item>
+        <item name="colorAccent">@android:color/white</item>
+    </style>
+    <style name="Theme.Pulso.Fullscreen" parent="Theme.Pulso">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="Widget.Pulso.LevelButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/btn_level_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingHorizontal">20dp</item>
+    </style>
+</resources>

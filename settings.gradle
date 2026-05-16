@@ -17,4 +17,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "PULSO"
-include ':app'
+include ':core'
+include ':android'
